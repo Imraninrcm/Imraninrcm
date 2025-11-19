@@ -1,4 +1,4 @@
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=38&pause=500&color=FFBB37&center=true&width=780&height=150&lines=Hello+There!;I'm+Risan+Paul;Pursuing+B.Tech+in+CS+Engineering" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=38&pause=500&color=FFBB37&center=true&width=780&height=150&lines=Hello+There!;I'm+Imran+Ali;Pursuing+B.Tech+in+CS+Engineering" alt="Typing SVG" /></a>
 
 - 🌱 I’m currently learning DSA & Web development.
 - 😄 I'm Always ready to learn something new.
@@ -32,16 +32,13 @@
 <hr>
 <p align=center>Languages</p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,html,css" />
+  <img src="https://skillicons.dev/icons?i=c,bootstrap,html,css,express,git,js,mongodb,mysql,nodejs,npm," />
 </p>
 <br>
 <hr>
 <p align=center>Tools I use</p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,vscode" />
-</p>
-<p align="center">
-  <img align="center" src="https://profile-counter.glitch.me/Imraninrcm/count.svg" />
+  <img src="https://skillicons.dev/icons?i=discord,github,linux,ubuntu" />
 </p>
 
 <!--
